@@ -1659,7 +1659,8 @@ footer a{color:var(--gold)!important}
 
     // 2. Auto-hide functionality (Triggers exactly at 2000 milliseconds)
     setTimeout(() => {
-      loaderOverlay.classList.add("loader-hidden");
+		// disable the page 
+      //loaderOverlay.classList.add("loader-hidden");
       // Clean up interval when loader finishes showing
       setTimeout(() => clearInterval(timerInterval), 500); 
     }, 2000);
